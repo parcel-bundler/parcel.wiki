@@ -2,7 +2,7 @@ To use the latest HEAD version of Parcel, paste each line:
 
 ```
 # clone
-pushd . ; mkdir -p /tmp/parcel/head/ && cd /tmp/parcel/head/.git || git clone https://github.com/parcel-bundler/parcel /tmp/parcel/head && cd /tmp/parcel/head/.git ; popd
+pushd . ; mkdir -p /tmp/parcel/head/ && cd /tmp/parcel/head/.git 2>/dev/null || git clone https://github.com/parcel-bundler/parcel /tmp/parcel/head && cd /tmp/parcel/head/.git ; popd
 
 # update
 pushd . ; cd /tmp/parcel/head/ ; yarn unlink ; git stash && git checkout master && git pull && yarn && yarn link ; popd
