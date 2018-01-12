@@ -61,8 +61,11 @@ git fetch
 git stash
 git checkout shawwn-user-test
 
+npm unlink
 npm i
 npm link
+
+yarn unlink
 yarn
 yarn link
 ```
