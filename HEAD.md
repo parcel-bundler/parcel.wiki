@@ -46,3 +46,22 @@ rd /s /q .cache
 # run
 ./node_modules/.bin/parcel --no-cache src/index.html 
 ```
+
+To use a feature branch:
+
+```
+# (windows)
+cd C:\tmp\parcel\head
+
+# (unix)
+cd /tmp/parcel/head
+
+git fetch
+git stash
+git checkout shawwn-user-test
+
+npm i
+npm link
+yarn
+yarn link
+```
