@@ -10,7 +10,12 @@ pushd . ; cd /tmp/parcel/head/ ; yarn unlink ; git stash && git checkout master 
 # use
 cd your/project/somewhere
 yarn && yarn link parcel-bundler
-realpath "$(yarn which parcel | grep ^/)"  # this should print /tmp/parcel/head/bin/cli.js
+
+# verify: this should print /tmp/parcel/head/bin/cli.js
+realpath "$(yarn which parcel | grep ^/)"  
+
+# verify: this should print the latest version of parcel
+yarn parcel --version
 
 # kill all existing parcel instances
 ps ax | egrep 'node ' | egrep '[.]bin/parcel ' | awk '{ print $1; }' | xargs kill -9
