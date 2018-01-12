@@ -47,7 +47,7 @@ rd /s /q .cache
 ./node_modules/.bin/parcel --no-cache src/index.html 
 ```
 
-#branches
+# branches
 To use a feature branch:
 
 ```
