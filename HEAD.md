@@ -82,3 +82,7 @@ yarn unlink
 yarn
 yarn link
 ```
+
+# misc
+
+Thank you to Typbillcal for testing this on mac, and Dadmin for testing on Windows
