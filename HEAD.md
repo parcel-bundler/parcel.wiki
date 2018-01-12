@@ -1,25 +1,48 @@
 To use the latest HEAD version of Parcel, paste each line:
 
 ```
-# clone
+# (windows) clone
+mkdir C:\tmp\parcel
+cd C:\tmp\parcel 
+git clone https://github.com/parcel-bundler/parcel head
+cd head
+
+# (windows) update
+cd C:\tmp\parcel\head
+git stash
+git checkout master
+git pull
+npm i
+npm test
+
+# (unix) clone
 pushd . ; mkdir -p /tmp/parcel/head/ && cd /tmp/parcel/head/.git 2>/dev/null || git clone https://github.com/parcel-bundler/parcel /tmp/parcel/head && cd /tmp/parcel/head/.git ; popd
 
-# update
-pushd . ; cd /tmp/parcel/head/ ; yarn unlink ; git stash && git checkout master && git pull && yarn && yarn link ; popd
+# (unix) update
+pushd . ; cd /tmp/parcel/head/ ; npm unlnk ; yarn unlink ; git stash && git checkout master && git pull && npm i && npm link && yarn link ; popd
 
 # use
 cd your/project/somewhere
-yarn && yarn link parcel-bundler
+npm link parcel-bundler
+yarn link parcel-bundler
 
-# verify: this should print /tmp/parcel/head/bin/cli.js
-realpath "$(yarn which parcel | grep ^/)"  
+# (unix) verify node_modules/.bin/parcel points to /tmp/parcel/head/bin/cli.js
+realpath node_modules/.bin/parcel
 
-# verify: this should print the latest version of parcel
+# (windows) verify node_modules/.bin/parcel points to C:\tmp\parcel\head\bin\cli.js
+
+# this should print the latest version of parcel
 yarn parcel --version
 
-# kill all existing parcel instances
+# (unix) kill all existing parcel instances
 ps ax | egrep 'node ' | egrep '[.]bin/parcel ' | awk '{ print $1; }' | xargs kill -9
 
-# run and open in browser:
-rm -rf .cache && yarn parcel --no-cache src/index.html & sleep 5 && open http://localhost:1234 && fg
+# (unix) clear cache
+rm -rf .cache
+
+# (windows) clear cache
+rd /s /q .cache
+
+# run
+./node_modules/.bin/parcel --no-cache src/index.html 
 ```
