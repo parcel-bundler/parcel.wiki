@@ -19,12 +19,11 @@ npm test
 pushd . ; mkdir -p /tmp/parcel/head/ && cd /tmp/parcel/head/.git 2>/dev/null || git clone https://github.com/parcel-bundler/parcel /tmp/parcel/head && cd /tmp/parcel/head/.git ; popd
 
 # (unix) update
-pushd . ; cd /tmp/parcel/head/ ; npm unlnk ; yarn unlink ; git stash && git checkout master && git pull && npm i && npm link && yarn link ; popd
+pushd . ; cd /tmp/parcel/head/ ; yarn unlink ; git stash && git checkout master && git pull && yarn && yarn link ; popd
 
 # use
 cd your/project/somewhere
-npm link parcel-bundler
-yarn link parcel-bundler
+yarn link parcel-bundler # or npm
 
 # (unix) verify node_modules/.bin/parcel points to /tmp/parcel/head/bin/cli.js
 realpath node_modules/.bin/parcel
@@ -61,10 +60,6 @@ git fetch
 git stash
 git checkout shawwn-user-test
 
-npm unlink
-npm i
-npm link
-
 yarn unlink
 yarn
 yarn link
@@ -82,10 +77,6 @@ cd /tmp/parcel/head
 git fetch
 git stash
 git checkout master
-
-npm unlink
-npm i
-npm link
 
 yarn unlink
 yarn
