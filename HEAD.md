@@ -48,7 +48,7 @@ rd /s /q .cache
 ```
 
 # branches
-To use a feature branch:
+To use a feature branch, e.g. shawwn-user-test:
 
 ```
 # (windows)
@@ -60,6 +60,28 @@ cd /tmp/parcel/head
 git fetch
 git stash
 git checkout shawwn-user-test
+
+npm unlink
+npm i
+npm link
+
+yarn unlink
+yarn
+yarn link
+```
+
+To revert to master branch:
+
+```
+# (windows)
+cd C:\tmp\parcel\head
+
+# (unix)
+cd /tmp/parcel/head
+
+git fetch
+git stash
+git checkout master
 
 npm unlink
 npm i
