@@ -40,7 +40,7 @@ ps ax | egrep 'node ' | egrep '[.]bin/parcel ' | awk '{ print $1; }' | xargs kil
 rm -rf .cache
 
 # (windows) clear cache
-rd /s /q .cache
+rm .cache -r -fo
 
 # run
 ./node_modules/.bin/parcel --no-cache src/index.html 
