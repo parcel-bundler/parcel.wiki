@@ -26,24 +26,14 @@ cd your/project/somewhere
 yarn link parcel-bundler # or npm
 
 # (unix) verify node_modules/.bin/parcel points to /tmp/parcel/head/bin/cli.js
-realpath node_modules/.bin/parcel
-
 # (windows) verify node_modules/.bin/parcel points to C:\tmp\parcel\head\bin\cli.js
-
-# this should print the latest version of parcel
-yarn parcel --version
-
-# (unix) kill all existing parcel instances
-ps ax | egrep 'node ' | egrep '[.]bin/parcel ' | awk '{ print $1; }' | xargs kill -9
-
-# (unix) clear cache
-rm -rf .cache
-
-# (windows) clear cache
-rm .cache -r -fo
+# delete .cache folder
 
 # run
-./node_modules/.bin/parcel --no-cache src/index.html 
+./node_modules/.bin/parcel --no-cache src/index.html
+
+# alternatively, if you're using yarn, you can run parcel more easily:
+yarn parcel --no-cache src/index.html
 ```
 
 # branches
