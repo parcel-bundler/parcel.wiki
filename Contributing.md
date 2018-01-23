@@ -6,11 +6,11 @@ https://slack.parceljs.org/
 
 If you need any help or want someone to set up the workspace with you and get you stepping through code in your IDE, ping @shawwn or make some noise in #contributors. Don't be afraid to speak up!
 
-# Handy notes for new contributors
+## Notes for new contributors
 
 **NOTE:** `PARCEL_WORKERS=0` is handy for debugging, because all code will run on the main thread. You can then place breakpoints in Asset code. (Normally these breakpoints won't trigger, because the code executes in a subprocess.)
 
-**NOTE:** When developing plugins or new Asset types, run with `--no-cache` (or pass `noCache: true` to `Bundler` options). Parcel uses caching by default, but during development you'll normally pass incomplete results into the cache. This can leave you wondering why you're constantly seeing old results.
+**NOTE:** When developing plugins or new Asset types, run with `--no-cache` (or pass `cache: false` to `Bundler` options). Parcel uses caching by default, but during development you'll normally pass incomplete results into the cache. This can leave you wondering why you're constantly seeing old results.
 
 Here's a brief, informal explanation of the overall design of Parcel. It might help you get oriented.
 
