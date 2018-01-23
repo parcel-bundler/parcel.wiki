@@ -14,4 +14,4 @@ If you need any help or want someone to set up the workspace with you and get yo
 
 Here's a brief, informal explanation of the overall design of Parcel. It might help you get oriented.
 
-<img src="https://user-images.githubusercontent.com/59632/35305495-1452989e-005f-11e8-8b04-83149d30d2d9.png" width="60%" height="60%">
+<img src="https://user-images.githubusercontent.com/59632/35305495-1452989e-005f-11e8-8b04-83149d30d2d9.png" width="80%" height="80%">
