@@ -2,7 +2,7 @@ Thanks for contributing to Parcel! We're quite open to new feature requests, or 
 
 We tend to hang out in the #contributors channel on our public Slack:
 
-https://slack.parceljs.org/
+https://slack.parceljs.org/ 
 
 If you need any help or want someone to set up the workspace with you and get you stepping through code in your IDE, ping @shawwn or make some noise in #contributors. Don't be afraid to speak up!
 
