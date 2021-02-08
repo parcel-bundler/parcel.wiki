@@ -1,4 +1,4 @@
-> **See https://github.com/parcel-bundler/parcel/blob/master/CONTRIBUTING.md**
+> **See https://github.com/parcel-bundler/parcel/blob/v2/CONTRIBUTING.md**
 
 Thanks for contributing to Parcel! We're quite open to new feature requests, or any work you want to do.
 
